@@ -1,0 +1,19 @@
+# Compiled class files
+src/main/webapp/WEB-INF/classes/
+
+# WAR files
+*.war
+src/main/webapp/sahayak.war
+
+# Build output
+out/
+
+# JAR files
+src/main/webapp/WEB-INF/lib/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
